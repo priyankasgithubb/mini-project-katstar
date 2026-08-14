@@ -34,7 +34,7 @@ function App() {
 
   const dd = async (u) => {
     try {
-      let req = await fetch('http://localhost:3001/dd', {
+      let req = await fetch('https://mini-project-katstar.onrender.com/dd', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ u: u })
@@ -54,7 +54,7 @@ function App() {
       return
     }
 
-    let req = await fetch('http://localhost:3001/aa', {
+    let req = await fetch('https://mini-project-katstar.onrender.com/aa', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ u: a, p: b })
@@ -77,7 +77,7 @@ function App() {
       return
     }
 
-    let req = await fetch('http://localhost:3001/bb', {
+    let req = await fetch('https://mini-project-katstar.onrender.com/bb', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ u: a, p: b })
@@ -160,7 +160,7 @@ function App() {
   }
 
   const ii = async (m) => {
-    let req = await fetch('http://localhost:3001/ii', {
+    let req = await fetch('https://mini-project-katstar.onrender.com/ii', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ u: a, m: m })
